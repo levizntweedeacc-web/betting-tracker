@@ -1,0 +1,18 @@
+repos:
+  - repo: local
+    hooks:
+      - id: no-bet-placement
+        name: no bet placement
+        entry: python scripts/check_no_bet_placement.py
+        language: system
+        pass_filenames: false
+      - id: ruff
+        name: ruff
+        entry: ruff check .
+        language: system
+        pass_filenames: false
+      - id: pytest
+        name: pytest
+        entry: pytest
+        language: system
+        pass_filenames: false
